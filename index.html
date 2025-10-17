@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARS Deep Crush - Innovating Through Software and Robotics</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for aesthetics */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-thumb {
+            /* Using the new primary-dark deep blue color */
+            background-color: #0033CC; 
+            border-radius: 4px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+    </style>
+    <script>
+        // UPDATED: Strict Electric Blue and White Palette Applied
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#0033CC',       // Deep Blue/Navy (Main dark color)
+                        'secondary-accent': '#00A8F7',   // Bright Electric Blue (Main accent, interaction, and former violet color)
+                        'accent-light': '#E0F7FF',       // Very Light Blue/White (Subtle detail color)
+                        'text-light': '#ffffff',         // Pure White text for dark backgrounds
+                        'bg-section': '#ffffff',        // Pure White for maximum crispness
+                        'bg-alt': '#F0F8FF',            // Very Pale Blue (Subtle alternating background)
+                        'ars-red': '#00A8F7',           // Electric Blue (Replacing the brand red to enforce strict palette)
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bg-section text-gray-800">
+
+    <!-- Header & Navigation -->
+    <!-- Background switched to the new deep blue primary color -->
+    <header class="sticky top-0 z-50 bg-primary-dark/95 shadow-2xl backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4 md:justify-start md:space-x-10">
+                <!-- Logo -->
+                <div class="flex justify-start lg:w-0 lg:flex-1">
+                    <a href="#" class="text-2xl font-extrabold text-text-light tracking-tighter">
+                        ARS <span class="text-ars-red">Deep Crush</span>
+                    </a>
+                </div>
+                <!-- Navigation Links -->
+                <nav class="hidden md:flex space-x-10">
+                    <!-- Hover text uses the bright electric blue accent -->
+                    <a href="#about" class="text-base font-medium text-gray-200 hover:text-secondary-accent transition duration-150">About</a>
+                    <a href="#expertise" class="text-base font-medium text-gray-200 hover:text-secondary-accent transition duration-150">Expertise</a>
+                    <a href="#why-us" class="text-base font-medium text-gray-200 hover:text-secondary-accent transition duration-150">Why Us</a>
+                </nav>
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center justify-end md:flex-1 lg:w-0">
+                    <a href="#contact" class="ml-8 inline-flex items-center justify-center whitespace-nowrap px-4 py-2 border border-transparent rounded-lg shadow-xl text-base font-medium text-white bg-secondary-accent hover:bg-primary-dark transition duration-150 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary-accent">
+                        Contact ARS
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <!-- Background is the new, soft 'bg-alt' pale blue -->
+        <section class="relative pt-16 pb-20 md:pt-24 md:pb-32 bg-bg-alt overflow-hidden shadow-inner">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                    <div class="lg:col-span-6 xl:col-span-7">
+                        <div class="text-center lg:text-left">
+                            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 leading-tight">
+                                Innovating Through <span class="text-secondary-accent">Software</span> and <span class="text-ars-red">Robotics</span>
+                            </h1>
+                            <p class="mt-4 text-xl text-gray-600 max-w-lg mx-auto lg:mx-0">
+                                Forward-thinking technology specialized in custom software development, innovative services, and advanced robotics solutions.
+                            </p>
+                            <div class="mt-10 flex flex-col sm:flex-row justify-center lg:justify-start gap-3">
+                                <!-- CTA button uses the new primary-dark deep blue -->
+                                <a href="#contact" class="inline-flex justify-center rounded-lg shadow-2xl px-8 py-3 text-base font-semibold text-white bg-primary-dark hover:bg-secondary-accent transition duration-300 transform hover:scale-[1.02] ring-4 ring-primary-dark/20">
+                                    Get Detailed Information
+                                </a>
+                                <a href="#expertise" class="inline-flex justify-center rounded-lg px-8 py-3 text-base font-semibold text-primary-dark bg-white border border-gray-300 hover:bg-gray-100 transition duration-300 shadow-md">
+                                    See Our Expertise
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Logo/Illustration Area -->
+                    <div class="mt-12 lg:mt-0 lg:col-span-6 xl:col-span-5 flex justify-center items-center">
+                        <!-- Simple SVG Placeholder for ARS Logo -->
+                        <div class="w-full max-w-md h-auto p-8 rounded-xl bg-white shadow-2xl border border-gray-100">
+                            <!-- Updated SVG colors to use new primary-dark and ars-red (now electric blue) -->
+                            <svg viewBox="0 0 200 200" class="mx-auto w-32 h-32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="100" cy="100" r="90" stroke="#0033CC" stroke-width="4"/>
+                                <text x="100" y="85" text-anchor="middle" font-size="28" font-weight="bold" fill="#00A8F7">A R S</text>
+                                <text x="100" y="115" text-anchor="middle" font-size="16" fill="#0033CC">Software</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Us & Innovations Section -->
+        <!-- Background is pure white 'bg-bg-section' -->
+        <section id="about" class="py-16 md:py-24 bg-bg-section">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-start">
+                    <!-- About Us Column -->
+                    <div>
+                        <h2 class="text-base text-ars-red font-semibold tracking-wide uppercase">About Us</h2>
+                        <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                            A Forward-Thinking Technology Partner
+                        </p>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            ARS Deep Crush is a forward-thinking technology company specializing in custom software development, innovative services, and advanced robotics. Our mission is to deliver innovative and efficient technology tailored to the needs of businesses and individuals alike.
+                        </p>
+                    </div>
+                    <!-- Innovations Column -->
+                    <div class="mt-10 lg:mt-0 p-8 rounded-xl bg-bg-alt shadow-xl border border-gray-100">
+                        <h3 class="text-2xl font-bold text-primary-dark mb-4">Our Innovations</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            From student and inventory management systems to AI-integrated robotics and surveillance tools, we build products for real-life applications. Our products are user-centric, scalable, and secure.
+                        </p>
+                        <p class="mt-4 text-gray-700 leading-relaxed">
+                            Our head office is a vibrant hub of innovation, where ideas come to life with the help of a passionate team.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. Expertise Section -->
+        <!-- Background is the new deep blue primary color -->
+        <section id="expertise" class="py-16 md:py-24 bg-primary-dark">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-base text-ars-red font-semibold tracking-wide uppercase">Capabilities</h2>
+                    <p class="mt-2 text-3xl font-bold tracking-tight text-text-light sm:text-4xl">
+                        Our Expertise
+                    </p>
+                </div>
+                <div class="mt-10 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
+                    
+                    <!-- Cards use the new, vibrant electric blue accent for icons and shadows -->
+                    <!-- Expertise Card 1: Business Software -->
+                    <div class="bg-white p-6 rounded-xl shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:shadow-secondary-accent/70">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7L12 3L4 7V17L12 21L20 17V7Z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-1">Business Software</h3>
+                        <p class="text-gray-600 text-xs">Custom business software development</p>
+                    </div>
+
+                    <!-- Expertise Card 2: Inventory & Management -->
+                    <div class="bg-white p-6 rounded-xl shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:shadow-secondary-accent/70">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11H8V8H16M16 15H8V18H16M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3Z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-1">Inventory Solutions</h3>
+                        <p class="text-gray-600 text-xs">Inventory and management solutions</p>
+                    </div>
+
+                    <!-- Expertise Card 3: Robotics -->
+                    <div class="bg-white p-6 rounded-xl shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:shadow-secondary-accent/70">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20C10 18.9 9.1 18 8 18H6C4.9 18 4 18.9 4 20M14 20C14 18.9 13.1 18 12 18H10M18 20C18 18.9 17.1 18 16 18H14M20 8C20 6.9 19.1 6 18 6H6C4.9 6 4 6.9 4 8V16C4 17.1 4.9 18 6 18H18C19.1 18 20 17.1 20 16V8Z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-1">Smart Robotics</h3>
+                        <p class="text-gray-600 text-xs">Smart Robotics for Service and Industry</p>
+                    </div>
+
+                    <!-- Expertise Card 4: Accounting & Surveillance -->
+                    <div class="bg-white p-6 rounded-xl shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:shadow-secondary-accent/70">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM18 17C18 19.21 16.21 21 14 21H10C7.79 21 6 19.21 6 17V15C6 13.34 7.34 12 9 12H15C16.66 12 18 13.34 18 15V17Z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-1">Integrated Systems</h3>
+                        <p class="text-gray-600 text-xs">Integrated accounting and surveillance systems</p>
+                    </div>
+
+                    <!-- Expertise Card 5: Web & Dashboards -->
+                    <div class="bg-white p-6 rounded-xl shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:shadow-secondary-accent/70">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-full bg-secondary-accent/10 text-secondary-accent mb-4">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 17C10.34 17 9 15.66 9 14C9 12.34 10.34 11 12 11C13.66 11 15 12.34 15 14C15 15.66 13.66 17 12 17ZM12 7C9.24 7 7 9.24 7 12C7 14.76 9.24 17 12 17C14.76 17 17 14.76 17 12C17 9.24 14.76 7 12 7Z"/></svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-1">Web Portals</h3>
+                        <p class="text-gray-600 text-xs">Integrated web portals and dashboards</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Why Choose Us Section -->
+        <!-- Background is the new, clean 'bg-alt' soft pale blue -->
+        <section id="why-us" class="py-16 md:py-24 bg-bg-alt">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:text-center mb-12">
+                    <h2 class="text-base text-secondary-accent font-semibold tracking-wide uppercase">Differentiators</h2>
+                    <p class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                        Why Choose ARS Deep Crush?
+                    </p>
+                </div>
+                <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Value 1: Technology & Innovation -->
+                    <div class="p-6 rounded-xl shadow-xl border-t-4 border-ars-red bg-white hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Future-Proof Tech</h3>
+                        <p class="text-gray-600 text-sm">Focus on future technology and innovation, ensuring your solution remains relevant and competitive.</p>
+                    </div>
+
+                    <!-- Value 2: Customer-First Approach -->
+                    <div class="p-6 rounded-xl shadow-xl border-t-4 border-ars-red bg-white hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Customer-First</h3>
+                        <p class="text-gray-600 text-sm">Customer-first approach with dedicated, ongoing support to ensure your success long after deployment.</p>
+                    </div>
+
+                    <!-- Value 3: Modern, Scalable Systems -->
+                    <div class="p-6 rounded-xl shadow-xl border-t-4 border-ars-red bg-white hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Modern & Stable</h3>
+                        <p class="text-gray-600 text-sm">We build modern, scalable, and stable systems that can grow alongside your business without limitations.</p>
+                    </div>
+
+                    <!-- Value 4: AI, IoT, and Automation -->
+                    <div class="p-6 rounded-xl shadow-xl border-t-4 border-ars-red bg-white hover:shadow-2xl transition duration-300">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">AI & Automation</h3>
+                        <p class="text-gray-600 text-sm">Proven expertise in integrating AI, IoT, and automation for powerful, intelligent features.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contact Section -->
+        <!-- Background remains the primary-dark deep blue -->
+        <section id="contact" class="py-16 md:py-24 bg-primary-dark text-text-light">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold tracking-tight text-text-light sm:text-4xl">
+                        Connect with ARS Deep Crush
+                    </h2>
+                    <p class="mt-4 text-xl text-gray-300">
+                        We're ready to start building your innovative solution.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+                    <!-- Contact Details Column -->
+                    <div class="bg-white p-8 rounded-xl shadow-2xl text-gray-800">
+                        <h3 class="text-2xl font-bold mb-6 text-primary-dark">Contact Us</h3>
+                        
+                        <div class="space-y-4">
+                            <!-- Email -->
+                            <div class="flex items-center space-x-3">
+                                <!-- Icon color changed to ars-red (now electric blue) -->
+                                <svg class="h-6 w-6 text-ars-red" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-1 12H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v12a2 2 0 01-2 2z"/></svg>
+                                <p class="text-lg">Email: <a href="mailto:arssoftwareandrobots123@gmail.com" class="text-secondary-accent hover:underline">arssoftwareandrobots123@gmail.com</a></p>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="flex items-center space-x-3">
+                                <svg class="h-6 w-6 text-ars-red" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                                <p class="text-lg">Phone: <a href="tel:+919632546448" class="text-secondary-accent hover:underline">+91 96325 46448</a></p>
+                            </div>
+
+                            <!-- Whatsapp -->
+                            <div class="flex items-center space-x-3">
+                                <svg class="h-6 w-6 text-ars-red" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.5 12C17.5 14.76 16.03 16.89 13.5 17.5V20.5L10.5 17.5H8.5C6.03 16.89 4.5 14.76 4.5 12C4.5 8.96 7.46 6 12 6C16.54 6 19.5 8.96 19.5 12H17.5Z"/></svg>
+                                <p class="text-lg">Whatsapp: <a href="https://wa.me/919632546448" target="_blank" class="text-secondary-accent hover:underline">Click to Whatsapp</a></p>
+                            </div>
+
+                             <!-- Special Feature CTA -->
+                            <div class="pt-4">
+                                <!-- CTA color changed to ars-red (now electric blue) and hover to primary-dark -->
+                                <a href="#" class="inline-flex justify-center rounded-lg px-6 py-3 text-base font-semibold text-white bg-ars-red hover:bg-primary-dark transition duration-300 shadow-xl">
+                                    ARS Gas Cylinder Accounting Software: Account Detail
+                                </a>
+                                <p class="text-xs text-gray-500 mt-2">Click the link to get more details</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Office Location Column -->
+                    <div class="p-8 rounded-xl shadow-2xl bg-white text-gray-800">
+                        <h3 class="text-2xl font-bold mb-6 text-primary-dark">About Our Office</h3>
+                        
+                        <!-- Placeholder for Office Image - Updated color to match primary-dark -->
+                        <img src="https://placehold.co/350x200/0033CC/ffffff?text=ARS+Office+Location" alt="ARS Deep Crush Office Location" class="w-full h-auto rounded-lg shadow-md mb-4" onerror="this.onerror=null; this.src='https://placehold.co/350x200/0033CC/ffffff?text=ARS+Office+Location+Image+Unavailable'">
+
+                        <p class="font-semibold text-primary-dark mb-2">Address:</p>
+                        <address class="not-italic text-gray-700">
+                            Shop No 03, Kulkarni Pet, Ward No 02,<br>
+                            Near P. K. School, ILKAL - 587125,<br>
+                            Bagalkot, Karnataka, India
+                        </address>
+                        <p class="mt-4 text-gray-700">Location: <span class="font-medium text-secondary-accent">Ilkal (Ilkal - 587125, Bagalkote, Karnataka)</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-text-light py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <!-- Logo & Copyright -->
+                <div class="mb-4 md:mb-0">
+                    <p class="text-xl font-extrabold tracking-tighter text-white">ARS <span class="text-ars-red">Deep Crush</span></p>
+                    <p class="mt-2 text-sm text-gray-400">&copy; 2025 ARS Ideal Software. All rights reserved.</p>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="space-x-6 text-sm">
+                    <a href="#about" class="text-gray-400 hover:text-secondary-accent transition duration-150">About</a>
+                    <a href="#expertise" class="text-gray-400 hover:text-secondary-accent transition duration-150">Expertise</a>
+                    <a href="#contact" class="text-gray-400 hover:text-secondary-accent transition duration-150">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
